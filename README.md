@@ -1,6 +1,6 @@
-<img src="./banner.svg" width="100%" alt="Dileni Wijekoon · Software Engineering Student · Full-stack web and mobile development">
+<img src="./banner.svg?v=3" width="100%" alt="Dileni Wijekoon · Software Engineering Undergraduate · Full-stack web and mobile development">
 
-I’m **Dileni**, a software engineering student building mobile apps with React Native and web applications with Java. I like the questions that come up after a screen looks finished. What if two shoppers buy the last item at once? What if a trainer needs to correct yesterday’s register?
+I’m **Dileni**, a software engineering undergraduate building mobile apps with React Native and web applications with Java. I am also exploring AI engineering. I like the questions that come up after a screen looks finished. What if two shoppers buy the last item at once? What if a trainer needs to correct yesterday’s register?
 
 ## Selected projects
 
