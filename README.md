@@ -1,39 +1,26 @@
-<p align="center"><img src="./banner.svg" width="100%" alt="Dileni • Mobile apps, web development and APIs" /></p>
+<img src="./banner.svg" width="100%" alt="Dileni Wijekoon · Software Engineering Student · Full-stack web and mobile development">
 
-<h1 align="center">Hi, I'm Dileni 👋</h1>
-<p align="center"><strong>Full-stack developer · React Native &amp; Node.js</strong></p>
-<p align="center">
-  <a href="https://github.com/DileniUDW/StyleX-Project"><img alt="Explore StyleX" src="https://img.shields.io/badge/Explore%20StyleX-6941ba?style=for-the-badge" /></a>
-  <a href="https://github.com/DileniUDW?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/My%20repositories-155775?style=for-the-badge" /></a>
-</p>
+I’m **Dileni**, a software engineering student building mobile apps with React Native and web applications with Java. I like the questions that come up after a screen looks finished. What if two shoppers buy the last item at once? What if a trainer needs to correct yesterday’s register?
 
-## About me
+## Selected projects
 
-I build web and mobile apps. I enjoy following a feature from the first tap on a screen to the API request and the database record behind it.
+### [StyleX ↗](https://github.com/DileniUDW/StyleX-Project) &nbsp; · &nbsp; Mobile commerce
 
-One of my favourite examples is the wishlist in **StyleX**. A shopper can save an item while browsing, come back to it later and move it into their cart when they’re ready to order.
+I built a shopping flow from product search to order history. At checkout, the API checks stock and saves the order in one transaction. My API tests cover competing orders and double taps.
 
-## Featured project
+**React Native** · Expo · Node.js · Express · MySQL
 
-### [StyleX ↗](https://github.com/DileniUDW/StyleX-Project) · Fashion shopping app
+### [SkillHub ↗](https://github.com/DileniUDW/SkillHub-Project) &nbsp; · &nbsp; Training management
 
-| For shoppers | For store administrators |
+I built separate views for students, trainers and administrators. The service layer checks who can mark attendance and updates the existing entry when a trainer corrects a mark.
+
+**Java** · Jakarta EE · JSP · Bootstrap · Tomcat · JUnit 5
+
+## Engineering notes
+
+| Question | Inside the project |
 | --- | --- |
-| Search the catalogue, save favourites, check out with a saved address and review past orders. | Add products, update listings and remove items through the product API. |
-
-[View the project overview →](https://github.com/DileniUDW/StyleX-Project)
-
-## Tech stack & tools
-
-**Frontend & mobile**
-
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-59359C?style=for-the-badge" /> <img alt="React" src="https://img.shields.io/badge/React-59359C?style=for-the-badge" /> <img alt="React Native" src="https://img.shields.io/badge/React%20Native-59359C?style=for-the-badge" /> <img alt="Expo" src="https://img.shields.io/badge/Expo-59359C?style=for-the-badge" />
-
-**Backend & database**
-
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-175678?style=for-the-badge" /> <img alt="Express" src="https://img.shields.io/badge/Express-175678?style=for-the-badge" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-175678?style=for-the-badge" />
-
-**Development tools**
-
-<img alt="Git" src="https://img.shields.io/badge/Git-33354B?style=for-the-badge" /> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-33354B?style=for-the-badge" /> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-33354B?style=for-the-badge" />
+| How do two simultaneous checkouts affect stock? | [Follow a checkout request](https://github.com/DileniUDW/StyleX-Project#the-last-item) |
+| How do you correct attendance without counting a student twice? | [Follow an attendance correction](https://github.com/DileniUDW/SkillHub-Project#correcting-attendance) |
+| What happens when a student rejoins a course? | [See the enrolment rules](https://github.com/DileniUDW/SkillHub-Project#enrolment-rules) |
 
