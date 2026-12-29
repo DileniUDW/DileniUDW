@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<title>Dileni Wijekoon | Software Engineering Undergraduate</title>
+<defs>
+<radialGradient id="bg" cx="78%" cy="50%" r="74%"><stop stop-color="#372566"/><stop offset=".52" stop-color="#151635"/><stop offset="1" stop-color="#090b1a"/></radialGradient>
+<linearGradient id="edge"><stop stop-color="#59dcff"/><stop offset=".36" stop-color="#b1bcff"/><stop offset=".8" stop-color="#9976ff"/><stop offset="1" stop-color="#db9dfb"/></linearGradient>
+<linearGradient id="sky" x2=".95" y2="1"><stop stop-color="#0d183e"/><stop offset=".5" stop-color="#34339e"/><stop offset="1" stop-color="#b455dc"/></linearGradient>
+<linearGradient id="base" x2="0" y2="1"><stop stop-color="#8789c3"/><stop offset="1" stop-color="#272649"/></linearGradient>
+<clipPath id="screen"><rect x="754" y="67" width="330" height="184" rx="7"/></clipPath>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<path d="M60 70h34" stroke="#78dfff" stroke-width="4"/>
+<text x="108" y="77" fill="#96e8ff" font-size="20" font-weight="700" letter-spacing="1.9">SOFTWARE ENGINEERING UNDERGRADUATE</text>
+<text x="56" y="179" font-size="82" font-weight="700" letter-spacing="-3" fill="#faf9ff">Dileni Wijekoon</text>
+<text x="61" y="234" font-size="32" fill="#d7d0ff">Full-stack web &amp; mobile development</text>
+<text x="62" y="302" font-size="21" font-weight="700" fill="url(#edge)" letter-spacing="2">JAVA  ·  REACT  ·  AI ENGINEERING</text>
+</g>
+<ellipse cx="923" cy="310" rx="222" ry="11" fill="#090720" opacity=".62"/>
+<rect x="742" y="53" width="354" height="214" rx="16" fill="#090e25" stroke="url(#edge)" stroke-width="3"/>
+<circle cx="919" cy="60" r="2" fill="#777bAF"/>
+<g clip-path="url(#screen)">
+<rect x="754" y="67" width="330" height="184" fill="url(#sky)"/>
+<path d="M740 215 Q825 146 936 198 T1100 144 V260 H740Z" fill="#9585ff" opacity=".55"/>
+<path d="M744 155 Q865 262 979 193 T1110 193 V266 H744Z" fill="#5135b5"/>
+<path d="M740 208 Q825 174 913 220 T1100 175 V268 H740Z" fill="#171952"/>
+<path d="M750 225 Q830 183 910 225 T1100 194" fill="none" stroke="#849aff" stroke-width="2"/>
+<path d="M888 127l-25 21 25 21m62-42 25 21-25 21" stroke="#faf7ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M930 112l-22 72" stroke="#7cecff" stroke-width="9" stroke-linecap="round"/>
+</g>
+<path d="M742 265H1096L1143 300H695Z" fill="url(#base)" stroke="url(#edge)" stroke-width="2"/>
+<path d="M763 270H1075L1097 286H741Z" fill="#151632"/>
+<path d="M762 273h314" stroke="#7273a9" stroke-width="3" stroke-dasharray="13 4"/><path d="M756 278h326" stroke="#7273a9" stroke-width="3" stroke-dasharray="13 4"/><path d="M750 283h338" stroke="#7273a9" stroke-width="3" stroke-dasharray="13 4"/>
+<path d="M875 289H963L970 297H868Z" fill="#a69fe6" opacity=".55"/>
+<path d="M694 300H1144Q1141 311 1126 311H712Q697 311 694 300" fill="url(#edge)"/>
+<path d="M703 121v24m-12-12h24m410 62v18m-9-9h18" stroke="#a8dcff" stroke-width="2"/>
+</svg>
