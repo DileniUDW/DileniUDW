@@ -3,8 +3,8 @@
 <h1 align="center">Hi, I'm Dileni 👋</h1>
 <p align="center"><strong>Full-stack developer · React Native &amp; Node.js</strong></p>
 <p align="center">
-  <a href="https://github.com/DileniWije/StyleX-Project"><img alt="Explore StyleX" src="https://img.shields.io/badge/Explore%20StyleX-6941ba?style=for-the-badge" /></a>
-  <a href="https://github.com/DileniWije?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/My%20repositories-155775?style=for-the-badge" /></a>
+  <a href="https://github.com/DileniUDW/StyleX-Project"><img alt="Explore StyleX" src="https://img.shields.io/badge/Explore%20StyleX-6941ba?style=for-the-badge" /></a>
+  <a href="https://github.com/DileniUDW?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/My%20repositories-155775?style=for-the-badge" /></a>
 </p>
 
 ## About me
@@ -15,13 +15,13 @@ One of my favourite examples is the wishlist in **StyleX**. A shopper can save a
 
 ## Featured project
 
-### [StyleX ↗](https://github.com/DileniWije/StyleX-Project) · Fashion shopping app
+### [StyleX ↗](https://github.com/DileniUDW/StyleX-Project) · Fashion shopping app
 
 | For shoppers | For store administrators |
 | --- | --- |
 | Search the catalogue, save favourites, check out with a saved address and review past orders. | Add products, update listings and remove items through the product API. |
 
-[View the project overview →](https://github.com/DileniWije/StyleX-Project)
+[View the project overview →](https://github.com/DileniUDW/StyleX-Project)
 
 ## Tech stack & tools
 
